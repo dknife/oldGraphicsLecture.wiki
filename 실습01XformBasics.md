@@ -1,6 +1,6 @@
 [[그래픽스 강의 페이지로 돌아가기|https://github.com/dknife/oldGraphicsLecture/wiki]]
 
-![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg)
+![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/E1XformBasic.jpg)
 
 ```c++
 #include <windows.h>
