@@ -11,9 +11,11 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 ###실습코드
 
-#### Level 0
-
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
+
+[[그래픽스 실습 - 프리미티브로 별 그리기|실습00StarDrawingWithPrimitives]] 
+
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformBasic.jpg width=100>
 
 [[그래픽스 실습 - 프리미티브로 별 그리기|실습00StarDrawingWithPrimitives]] 
 
