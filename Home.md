@@ -18,7 +18,7 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
 
-[[실습00StarDrawingWithPrimitives|그래픽스 실습 - 프리미티브로 별 그리기]] 
+[[그래픽스 실습 - 프리미티브로 별 그리기|실습00StarDrawingWithPrimitives]] 
 
 #### 실습 2-A
 
