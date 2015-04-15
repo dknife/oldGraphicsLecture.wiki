@@ -14,7 +14,7 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 ###실습코드
 
-#### 실습 1
+#### Level 0
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
 
