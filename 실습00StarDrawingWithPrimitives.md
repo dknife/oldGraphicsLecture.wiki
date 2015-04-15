@@ -1,3 +1,5 @@
+[[강의 페이지로 돌아가기|https://github.com/dknife/oldGraphicsLecture/wiki]]
+
 ```c++
 #include <windows.h>
 #include <gl/gl.h>
