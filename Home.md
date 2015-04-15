@@ -16,9 +16,9 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 #### 실습 1
 
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
 
-[[실습 1-1 스톱워치를 이용한 시계 구현 |PBM2015실습1-1]] 
+[[실습00StarDrawingWithPrimitives|그래픽스 실습 - 프리미티브로 별 그리기]] 
 
 #### 실습 2-A
 
