@@ -19,7 +19,7 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 [[변환(Tranform)의 기초|실습01XformBasics]] 
 
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
 
 [[복합 변환|실습01XformComposite]] 
 
