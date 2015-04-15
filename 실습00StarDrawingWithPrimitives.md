@@ -47,4 +47,4 @@ int main(int argc, char **argv) {
 }
 
 ```
-[Source at GitHub](https://github.com/dknife/201501LEC_OOP_JAVA/tree/master/Ex6_1_ClassCompare)
+[Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L00StarDrawingWithPrimitives)
