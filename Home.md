@@ -13,10 +13,10 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
 
-[[그래픽스 실습 - 프리미티브로 별 그리기|실습00StarDrawingWithPrimitives]] 
+[[프리미티브로 별 그리기|실습00StarDrawingWithPrimitives]] 
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/E1XformBasic.jpg width=100>
 
-[[그래픽스 실습 - 프리미티브로 별 그리기|실습00StarDrawingWithPrimitives]] 
+[[변환(Tranform)의 기초|실습01XformBasics]] 
 
 -------------------------
