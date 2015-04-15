@@ -1,5 +1,7 @@
 [[그래픽스 강의 페이지로 돌아가기|https://github.com/dknife/oldGraphicsLecture/wiki]]
 
+![logoImage](https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png)
+
 ```c++
 #include <windows.h>
 #include <gl/gl.h>
