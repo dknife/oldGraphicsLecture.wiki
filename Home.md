@@ -23,4 +23,7 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 [[복합 변환|실습01XformComposite]] 
 
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
+
+[[카메라 시점 / 뷰포트|실습01CameraViewport]] 
 -------------------------
