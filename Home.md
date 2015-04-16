@@ -11,20 +11,21 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 ###실습코드
 
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamViewport.jpg width=100>
 
-[[프리미티브로 별 그리기|실습00StarDrawingWithPrimitives]] 
-
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/E1XformBasic.jpg width=100>
-
-[[변환(Tranform)의 기초|실습01XformBasics]] 
+[[카메라 시점, 뷰포트|실습01CameraViewport]] 
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
 
 [[복합 변환|실습01XformComposite]] 
 
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/E1XformBasic.jpg width=100>
 
-[[카메라 시점, 뷰포트|실습01CameraViewport]] 
+[[변환(Tranform)의 기초|실습01XformBasics]] 
+
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
+
+[[프리미티브로 별 그리기|실습00StarDrawingWithPrimitives]] 
+
 
 -------------------------
