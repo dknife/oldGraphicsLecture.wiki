@@ -3,11 +3,19 @@
 ![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamViewport.jpg)
 
 ```c++
+#ifdef __APPLE__
+#include <OpenGL/gl.h>
+#include <OpenGL/glu.h>
+#include <GLUT/glut.h>
+#else
+#ifdef _WIN32
 #include <windows.h>
-#include <gl/gl.h>
-#include <gl/glut.h>
+#endif
+#include <GL/gl.h>
+#include <GL/glu.h>
+#include <GL/glut.h>
+#endif
 #include <math.h>
-
 int W, H;
 float asp=1.0;
 
