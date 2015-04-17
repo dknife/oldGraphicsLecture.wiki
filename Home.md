@@ -11,6 +11,10 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 ###실습코드
 
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2LightBasic.jpg width=100>
+
+[[간단한 조명 실습|실습02LightingBasics]] 
+
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2CameraClass.jpg width=100>
 
 [[6-DOF 카메라 클래스|실습01CameraClass6DOF]] 
