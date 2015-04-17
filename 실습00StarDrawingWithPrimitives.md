@@ -2,6 +2,8 @@
 
 ![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg)
 
+GitHub에서 소스 보기 ->[Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L00StarDrawingWithPrimitives)
+
 ```c++
 #ifdef __APPLE__
 #include <OpenGL/gl.h>
@@ -58,4 +60,3 @@ int main(int argc, char **argv) {
 }
 
 ```
-[Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L00StarDrawingWithPrimitives)
