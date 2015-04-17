@@ -13,6 +13,10 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamViewport.jpg width=100>
 
+[[상호작용적 카메라, 뷰포트|실습01InteractiveCamera]] 
+
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamViewport.jpg width=100>
+
 [[카메라 시점, 뷰포트|실습01CameraViewport]] 
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
