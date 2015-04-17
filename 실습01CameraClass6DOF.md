@@ -2,6 +2,8 @@
 
 ![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2CameraClass.jpg)
 
+GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02CameraClass)
+
 Camera.h
 ```c++
 #ifndef __CAMERA_H__YMK
@@ -298,4 +300,3 @@ int main(int argc, char **argv) {
     return 0;
 }
 ```
-[Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02CameraClass)
