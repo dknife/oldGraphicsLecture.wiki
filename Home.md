@@ -11,7 +11,7 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 ###실습코드
 
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2LightBasic.jpg width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2SpotLight.jpg width=100>
 
 [[Spotlight 실습|실습02Spotlight]] 
 
