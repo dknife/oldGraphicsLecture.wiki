@@ -2,6 +2,8 @@
 
 ![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2LightBasic.jpg)
 
+[Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02LightBasic)
+
 main.cpp
 ```c++
 #ifdef __APPLE__
@@ -121,4 +123,3 @@ int main(int argc, char **argv) {
     return 0;
 }
 ```
-[Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02LightBasic)
