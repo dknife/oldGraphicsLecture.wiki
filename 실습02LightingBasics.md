@@ -2,7 +2,7 @@
 
 ![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2LightBasic.jpg)
 
-[Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02LightBasic)
+GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02LightBasic)
 
 main.cpp
 ```c++
