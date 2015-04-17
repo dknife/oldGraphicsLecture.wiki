@@ -11,7 +11,7 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 ###실습코드
 
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamViewport.jpg width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1VPortInteractiveCam.jpg width=100>
 
 [[상호작용적 카메라, 뷰포트|실습01InteractiveCamera]] 
 
