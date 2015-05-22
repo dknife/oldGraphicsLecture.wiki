@@ -20,44 +20,46 @@ main.cpp
 #endif
 #include <math.h>
 
+#include <stdio.h>
 
-void LightSet(void) {
-    
-    
-    float ambient[] = {0.0f, 0.0f, 0.0f, 1.0f};
-    float diffuse[] = {1.0f, 1.0f, 1.0f, 1.0f};
-    float specular[] = {1.0f, 1.0f, 1.0f, 1.0f};
-    float position[] = {0.5f, 0.0f, 2.5f, 1.0f};
-    float direction[] = { 0.0, 0, -1 };
-    float shininess[] =  { 125.0 };
-    float cutoff[] = {10.0};
-    glLightfv(GL_LIGHT0, GL_AMBIENT, ambient);
-    glLightfv(GL_LIGHT0, GL_DIFFUSE, diffuse);
-    glLightfv(GL_LIGHT0, GL_SPECULAR, specular);
-    glLightfv(GL_LIGHT0, GL_POSITION, position);
-    glLightfv(GL_LIGHT0, GL_SPOT_DIRECTION, direction);
-    glLightfv(GL_LIGHT0, GL_SPOT_CUTOFF, cutoff);
-    glLightfv(GL_LIGHT0, GL_POSITION, position);
-    
-    glMaterialfv(GL_FRONT, GL_SPECULAR, specular);
-    glMaterialfv(GL_FRONT, GL_SHININESS, shininess);
-    
-    
-    glEnable(GL_LIGHTING);
-    glEnable(GL_LIGHT0);
+
+#define TEXSIZE 16
+GLubyte myTex[TEXSIZE][TEXSIZE][3];
+
+
+void CreateTexture(void) {
+    for(int i=0;i<TEXSIZE;i++) {
+        for(int j=0;j<TEXSIZE;j++) {
+            for(int k=0;k<3;k++) {
+                int c = TEXSIZE>>1;
+                float d = sqrt(double((c-i)*(c-i)+(c-j)*(c-j)));
+                myTex[i][j][k] =
+                (d>c)?(GLubyte) (255*float(rand()%1000)/999.0): 0;
+            }
+        }
+    }
 }
 
 
+
 void init(void) {
-    glEnable(GL_DEPTH_TEST);
-    glEnable(GL_COLOR_MATERIAL);
     
     glClearColor(0.8, 0.9, 0.9, 0.0);
-    glMatrixMode(GL_PROJECTION);
-    glLoadIdentity();
-    gluPerspective(60, 1, 1, 1000);
     
-    LightSet();
+    glEnable(GL_DEPTH_TEST);
+    ///////////////////////////
+    CreateTexture();
+    glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB,
+                 TEXSIZE, TEXSIZE, 0, GL_RGB,
+                 GL_UNSIGNED_BYTE, &myTex[0][0][0]);
+    
+    glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP);
+    glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_REPEAT);
+    glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+    glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
+    glTexEnvf(GL_TEXTURE_ENV, GL_TEXTURE_ENV_MODE, GL_DECAL);
+    glEnable(GL_TEXTURE_2D);
+    
 }
 
 void reshape(int w, int h) {
@@ -65,42 +67,25 @@ void reshape(int w, int h) {
     glViewport(0,0,w,h);
     glMatrixMode(GL_PROJECTION);
     glLoadIdentity();
-    gluPerspective(60, asp, 1, 1000);
+    glOrtho(-1*asp,1*asp, -0.5, 1.5, 0, 2);
 }
 
 
-void DrawAxes(void) {
-    
-    glDisable(GL_LIGHTING);
-    
-    glBegin(GL_LINES);
-    glColor3f(1,0,0);
-    glVertex3f(0,0,0);
-    glVertex3f(1,0,0);
-    glColor3f(0,0.5,0);
-    glVertex3f(0,0,0);
-    glVertex3f(0,1,0);
-    glColor3f(0,0,1);
-    glVertex3f(0,0,0);
-    glVertex3f(0,0,1);
-    glEnd();
-    
-    glEnable(GL_LIGHTING);
-}
 
 void DrawTriangle(void) {
     
+    glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+    glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
+    
     glBegin(GL_TRIANGLES);
-    float s = sqrt(3.0);
-    glColor3f(1,1,0);
-    glNormal3f(1/s,1/s,1/s);
-    glVertex3f(0,0.9,0);
-    glColor3f(1,1,1);
-    glNormal3f(-1/s,1/s,1/s);
-    glVertex3f(0.9,0,0);
-    glColor3f(1,0,0);
-    glNormal3f(1/s,-1/s,-1/s);
-    glVertex3f(-0.9,0,0);
+    glTexCoord2f(1,2);
+    glVertex3f(-0.5,1,0);
+    
+    glTexCoord2f(2,0);
+    glVertex3f(0,0,0);
+    
+    glTexCoord2f(0,0);
+    glVertex3f(-1,0,0);
     glEnd();
 }
 
@@ -109,26 +94,28 @@ void display(void) {
     glMatrixMode(GL_MODELVIEW);
     
     glLoadIdentity();
-    gluLookAt(3,0,5, 3,0,0, 0,1,0);
+    gluLookAt(0,0,1, 0,0,0, 0,1,0);
     
-    glLineWidth(4);
-    DrawAxes();
+    glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+    glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
+    glBegin(GL_QUADS);
+    glTexCoord2f(0,0);
+    glVertex3f(0,0,0);
+    glTexCoord2f(0,1);
+    glVertex3f(0,1,0);
+    glTexCoord2f(1,1);
+    glVertex3f(1,1,0);
+    glTexCoord2f(1,0);
+    glVertex3f(1,0,0);
+    glEnd();
     DrawTriangle();
-    
-    glPushMatrix();
-    for(int i=0;i<5;i++) {
-        glTranslatef(1.0, 0.0, 0.0);
-        glColor3f(float(rand()%100)/100.0, float(rand()%100)/100.0, float(rand()%100)/100.0);
-        glutSolidSphere(1,120,120);
-    }
-    glPopMatrix();
     
     glutSwapBuffers();
 }
 
 int main(int argc, char **argv) {
     glutInit(&argc, argv);
-    glutInitDisplayMode(GLUT_DOUBLE|GLUT_RGBA);
+    glutInitDisplayMode(GLUT_DOUBLE|GLUT_RGB);
     glutInitWindowSize(250, 250);
     glutInitWindowPosition(100,100);
     glutCreateWindow("Smooth Shading");
