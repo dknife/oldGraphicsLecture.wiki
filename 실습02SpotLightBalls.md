@@ -2,7 +2,7 @@
 
 ![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2SpotLightBalls.jpg)
 
-GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02SpotLight)
+GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/blob/master/sources/L02SpotLightBalls/main.cpp)
 
 main.cpp
 ```c++
