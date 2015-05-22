@@ -25,15 +25,14 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2CameraClass.jpg width=100>
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamClass.jpg width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1VPortInteractiveCam.jpg width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamViewport.jpg width=100>
 
 [[(6-DOF 카메라 클래스 - 1)|실습01CameraClass6DOF]] 
+
 [[(6-DOF 카메라 클래스 - 2)|실습01CameraClass6DOF2]] 
 
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1VPortInteractiveCam.jpg width=100>
-
 [[(상호작용적 카메라, 뷰포트)|실습01InteractiveCamera]] 
-
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamViewport.jpg width=100>
 
 [[(카메라 시점, 뷰포트)|실습01CameraViewport]] 
 
