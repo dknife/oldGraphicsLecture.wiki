@@ -42,7 +42,9 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/E1XformBasic.jpg width=100>
 
 [[(복합 변환 2 - 간단한 로봇 팔)|실습01XformRobotArm]] 
+
 [[(복합 변환)|실습01XformComposite]] 
+
 [[(변환(Tranform)의 기초)|실습01XformBasics]] 
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
