@@ -19,10 +19,13 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2SpotLight.jpg width=100>
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2LightBasic.jpg width=100>
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2SpotLightBalls.jpg width=100>
+
+[[간단한 조명 실습|실습02LightingBasics]] 
 
 [[Spotlight 실습|실습02Spotlight]] 
 
-[[간단한 조명 실습|실습02LightingBasics]] 
+[[여러 개의 공과 조명|실습02SpotLightBalls]] 
 
 ---------------
 
@@ -31,13 +34,13 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1VPortInteractiveCam.jpg width=100>
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamViewport.jpg width=100>
 
-[[6-DOF 카메라 클래스 - 1|실습01CameraClass6DOF]] 
-
-[[6-DOF 카메라 클래스 - 2|실습01CameraClass6DOF2]] 
+[[카메라 시점, 뷰포트|실습01CameraViewport]] 
 
 [[상호작용적 카메라, 뷰포트|실습01InteractiveCamera]] 
 
-[[카메라 시점, 뷰포트|실습01CameraViewport]] 
+[[6-DOF 카메라 클래스 - 1|실습01CameraClass6DOF]] 
+
+[[6-DOF 카메라 클래스 - 2|실습01CameraClass6DOF2]] 
 
 ---------------
 
@@ -45,11 +48,11 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/E1XformBasic.jpg width=100>
 
-[[복합 변환 2 - 간단한 로봇 팔|실습01XformRobotArm]] 
+[[변환(Tranform)의 기초|실습01XformBasics]] 
 
 [[복합 변환|실습01XformComposite]] 
 
-[[변환(Tranform)의 기초|실습01XformBasics]] 
+[[복합 변환 2 - 간단한 로봇 팔|실습01XformRobotArm]] 
 
 ---------------
 
