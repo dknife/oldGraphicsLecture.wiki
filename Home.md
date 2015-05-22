@@ -24,8 +24,9 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 [[간단한 조명 실습|실습02LightingBasics]] 
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2CameraClass.jpg width=100>
-
-[[6-DOF 카메라 클래스|실습01CameraClass6DOF]] 
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2CameraClass.jpg width=100>
+[[6-DOF 카메라 클래스 1|실습01CameraClass6DOF1]] 
+[[6-DOF 카메라 클래스 2|실습01CameraClass6DOF2]] 
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1VPortInteractiveCam.jpg width=100>
 
