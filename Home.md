@@ -15,12 +15,16 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 [[간단한 텍스처 실습|실습03SimpleTexture]] 
 
+---------------
+
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2SpotLight.jpg width=100>
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2LightBasic.jpg width=100>
 
 [[Spotlight 실습|실습02Spotlight]] 
 
 [[간단한 조명 실습|실습02LightingBasics]] 
+
+---------------
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2CameraClass.jpg width=100>
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamClass.jpg width=100>
@@ -35,6 +39,8 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 [[카메라 시점, 뷰포트|실습01CameraViewport]] 
 
+---------------
+
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformRobotArm.jpg width=100>
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/E1XformBasic.jpg width=100>
@@ -44,6 +50,8 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 [[복합 변환|실습01XformComposite]] 
 
 [[변환(Tranform)의 기초|실습01XformBasics]] 
+
+---------------
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1StarDrawing.jpg width=100>
 
