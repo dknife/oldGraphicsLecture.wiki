@@ -2,7 +2,7 @@
 
 ![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1CamClass.jpg)
 
-GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02CameraClass)
+GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L01CamClass)
 
 Camera.h
 ```c++
