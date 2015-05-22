@@ -2,7 +2,7 @@
 
 ![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg)
 
-GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L01TransformComposite)
+GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/blob/master/sources/L01TransformRobotArm/main.cpp)
 
 ```c++
 #ifdef __APPLE__
