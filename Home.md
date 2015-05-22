@@ -35,13 +35,13 @@ GitHub Link: https://github.com/dknife/oldGraphicsLecture
 
 [[카메라 시점, 뷰포트|실습01CameraViewport]] 
 
+<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformRobotArm.jpg width=100>
+
+[[복합 변환 2 - 간단한 로봇 팔|실습01XformRobotArm]] 
+
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
 
 [[복합 변환|실습01XformComposite]] 
-
-<img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex1XformComplex.jpg width=100>
-
-[[복합 변환 - 간단한 로봇 팔|실습01XformRobotArm]] 
 
 <img src=https://github.com/dknife/oldGraphicsLecture/blob/master/images/E1XformBasic.jpg width=100>
 
