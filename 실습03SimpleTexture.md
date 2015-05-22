@@ -1,6 +1,6 @@
 [[그래픽스 강의 페이지로 돌아가기|https://github.com/dknife/oldGraphicsLecture/wiki]]
 
-![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex2SpotLight.jpg)
+![logoImage](https://github.com/dknife/oldGraphicsLecture/blob/master/images/Ex3SimpleTexture.jpg)
 
 GitHub에서 소스 보기 -> [Source at GitHub](https://github.com/dknife/oldGraphicsLecture/tree/master/sources/L02SpotLight)
 
